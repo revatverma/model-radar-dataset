@@ -1,0 +1,430 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Model Radar — AI model changes</title>
+<link>https://radar.revai.dev/</link>
+<atom:link href="https://radar.revai.dev/feed.xml" rel="self" type="application/rss+xml"/>
+<description>New AI models, price changes and capability updates detected by Model Radar's live catalogue.</description>
+<lastBuildDate>Mon, 21 Dec 2026 08:23:01 GMT</lastBuildDate>
+  <item>
+    <title>Kimi K3.1 Pro (Moonshot AI) - price: Input $0.21 → $0.23 · Output $8.10 → $8.99 per 1M</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">price:moonshotai/kimi-k3.1-pro:2026-12-21T08:23:01.326Z</guid>
+    <pubDate>Mon, 21 Dec 2026 08:23:01 GMT</pubDate>
+    <description>Input $0.21 → $0.23 · Output $8.10 → $8.99 per 1M - moonshotai/kimi-k3.1-pro</description>
+  </item>
+  <item>
+    <title>Qwen3.6 35B A3B (Alibaba · Qwen) - price: Input $0.12 → $0.12 · Output $0.90 → $0.88 per 1M</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">price:qwen/qwen3.6-35b-a3b:2026-12-21T08:23:01.326Z</guid>
+    <pubDate>Mon, 21 Dec 2026 08:23:01 GMT</pubDate>
+    <description>Input $0.12 → $0.12 · Output $0.90 → $0.88 per 1M - qwen/qwen3.6-35b-a3b</description>
+  </item>
+  <item>
+    <title>Qwen3.5-9B (Alibaba · Qwen) - price: Input $0.075 → $0.085 · Output $0.11 → $0.13 per 1M</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">price:qwen/qwen3.5-9b:2026-12-21T08:23:01.326Z</guid>
+    <pubDate>Mon, 21 Dec 2026 08:23:01 GMT</pubDate>
+    <description>Input $0.075 → $0.085 · Output $0.11 → $0.13 per 1M - qwen/qwen3.5-9b</description>
+  </item>
+  <item>
+    <title>Kimi K3.1 Pro (Moonshot AI) - updated: Context 1048576 → 1048576 · Max output 693000 → 943718</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:moonshotai/kimi-k3.1-pro:2026-12-21T07:47:43.863Z</guid>
+    <pubDate>Mon, 21 Dec 2026 07:47:43 GMT</pubDate>
+    <description>Context 1048576 → 1048576 · Max output 693000 → 943718 - moonshotai/kimi-k3.1-pro</description>
+  </item>
+  <item>
+    <title>MiniMax M3.1 Flash (MiniMax) - price: Input $0.075 → $0.15 · Output $0.30 → $0.60 per 1M</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">price:minimax/minimax-m3.1-flash:2026-12-21T07:47:43.863Z</guid>
+    <pubDate>Mon, 21 Dec 2026 07:47:43 GMT</pubDate>
+    <description>Input $0.075 → $0.15 · Output $0.30 → $0.60 per 1M - minimax/minimax-m3.1-flash</description>
+  </item>
+  <item>
+    <title>Nano Banana 2.1 (Google) - updated: New capability flags: videoIn</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:google/gemini-nano-banana-2.1:2026-12-21T07:47:43.863Z</guid>
+    <pubDate>Mon, 21 Dec 2026 07:47:43 GMT</pubDate>
+    <description>New capability flags: videoIn - google/gemini-nano-banana-2.1</description>
+  </item>
+  <item>
+    <title>DeepSeek V4.1 Flash (DeepSeek) - price: Input $0.05 → $0.13 · Output $0.48 → $0.59 per 1M</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">price:deepseek/deepseek-v4.1-flash:2026-12-21T07:47:43.863Z</guid>
+    <pubDate>Mon, 21 Dec 2026 07:47:43 GMT</pubDate>
+    <description>Input $0.05 → $0.13 · Output $0.48 → $0.59 per 1M - deepseek/deepseek-v4.1-flash</description>
+  </item>
+  <item>
+    <title>GLM 5.3 (Z.ai) - price: Input $0.07 → $0.077 · Output $1.40 → $1.55 per 1M</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">price:z-ai/glm-5.3:2026-12-21T07:47:43.863Z</guid>
+    <pubDate>Mon, 21 Dec 2026 07:47:43 GMT</pubDate>
+    <description>Input $0.07 → $0.077 · Output $1.40 → $1.55 per 1M - z-ai/glm-5.3</description>
+  </item>
+  <item>
+    <title>DeepSeek V4 Pro 0813 (DeepSeek) - price: Input $0.66 → $1.32 · Output $1.98 → $3.96 per 1M</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">price:deepseek/deepseek-v4-pro-0813:2026-12-21T07:47:43.863Z</guid>
+    <pubDate>Mon, 21 Dec 2026 07:47:43 GMT</pubDate>
+    <description>Input $0.66 → $1.32 · Output $1.98 → $3.96 per 1M - deepseek/deepseek-v4-pro-0813</description>
+  </item>
+  <item>
+    <title>Nemotron 3.5 Lightning (NVIDIA) - price: Input $0.02 → $0.025 · Output $0.096 → $0.10 per 1M</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">price:nvidia/nemotron-3.5-lightning:2026-12-21T07:47:43.863Z</guid>
+    <pubDate>Mon, 21 Dec 2026 07:47:43 GMT</pubDate>
+    <description>Input $0.02 → $0.025 · Output $0.096 → $0.10 per 1M - nvidia/nemotron-3.5-lightning</description>
+  </item>
+  <item>
+    <title>Nemotron 3.5 Lightning (NVIDIA) - updated: Context 262144 → 262144 · Max output 65536 → 235929</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:nvidia/nemotron-3.5-lightning:2026-12-21T07:47:43.863Z</guid>
+    <pubDate>Mon, 21 Dec 2026 07:47:43 GMT</pubDate>
+    <description>Context 262144 → 262144 · Max output 65536 → 235929 - nvidia/nemotron-3.5-lightning</description>
+  </item>
+  <item>
+    <title>Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) (Google) - updated: New capability flags: videoIn</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:google/gemini-3.1-flash-lite-image:2026-12-21T07:47:43.863Z</guid>
+    <pubDate>Mon, 21 Dec 2026 07:47:43 GMT</pubDate>
+    <description>New capability flags: videoIn - google/gemini-3.1-flash-lite-image</description>
+  </item>
+  <item>
+    <title>Nano Banana 2 (Gemini 3.1 Flash Image) (Google) - updated: Context 131072 → 131072 · Max output 32768 → 58982</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:google/gemini-3.1-flash-image:2026-12-21T07:47:43.863Z</guid>
+    <pubDate>Mon, 21 Dec 2026 07:47:43 GMT</pubDate>
+    <description>Context 131072 → 131072 · Max output 32768 → 58982 - google/gemini-3.1-flash-image</description>
+  </item>
+  <item>
+    <title>Nano Banana 2 (Gemini 3.1 Flash Image) (Google) - updated: New capability flags: videoIn</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:google/gemini-3.1-flash-image:2026-12-21T07:47:43.863Z</guid>
+    <pubDate>Mon, 21 Dec 2026 07:47:43 GMT</pubDate>
+    <description>New capability flags: videoIn - google/gemini-3.1-flash-image</description>
+  </item>
+  <item>
+    <title>Nemotron 3 Nano Omni (free) (NVIDIA) - updated: New capability flags: structured</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:2026-12-21T07:47:43.863Z</guid>
+    <pubDate>Mon, 21 Dec 2026 07:47:43 GMT</pubDate>
+    <description>New capability flags: structured - nvidia/nemotron-3-nano-omni-30b-a3b-reasoning</description>
+  </item>
+  <item>
+    <title>Qwen3.6 35B A3B (Alibaba · Qwen) - price: Input $0.12 → $0.12 · Output $0.88 → $0.90 per 1M</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">price:qwen/qwen3.6-35b-a3b:2026-12-21T07:47:43.863Z</guid>
+    <pubDate>Mon, 21 Dec 2026 07:47:43 GMT</pubDate>
+    <description>Input $0.12 → $0.12 · Output $0.88 → $0.90 per 1M - qwen/qwen3.6-35b-a3b</description>
+  </item>
+  <item>
+    <title>DeepSeek V4 Pro 0423 (DeepSeek) - price: Input $0.88 → $0.89 · Output $1.51 → $1.51 per 1M</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">price:deepseek/deepseek-v4-pro:2026-12-21T07:47:43.863Z</guid>
+    <pubDate>Mon, 21 Dec 2026 07:47:43 GMT</pubDate>
+    <description>Input $0.88 → $0.89 · Output $1.51 → $1.51 per 1M - deepseek/deepseek-v4-pro</description>
+  </item>
+  <item>
+    <title>Gemma 4 26B A4B (Google) - price: Input $0.056 → $0.075 · Output $0.17 → $0.23 per 1M</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">price:google/gemma-4-26b-a4b-it:2026-12-21T07:47:43.863Z</guid>
+    <pubDate>Mon, 21 Dec 2026 07:47:43 GMT</pubDate>
+    <description>Input $0.056 → $0.075 · Output $0.17 → $0.23 per 1M - google/gemma-4-26b-a4b-it</description>
+  </item>
+  <item>
+    <title>Qwen3.5-9B (Alibaba · Qwen) - price: Input $0.085 → $0.075 · Output $0.13 → $0.11 per 1M</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">price:qwen/qwen3.5-9b:2026-12-21T07:47:43.863Z</guid>
+    <pubDate>Mon, 21 Dec 2026 07:47:43 GMT</pubDate>
+    <description>Input $0.085 → $0.075 · Output $0.13 → $0.11 per 1M - qwen/qwen3.5-9b</description>
+  </item>
+  <item>
+    <title>Kimi K2.5 (Moonshot AI) - price: Input $0.50 → $0.60 · Output $2.50 → $3 per 1M</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">price:moonshotai/kimi-k2.5:2026-12-21T07:47:43.863Z</guid>
+    <pubDate>Mon, 21 Dec 2026 07:47:43 GMT</pubDate>
+    <description>Input $0.50 → $0.60 · Output $2.50 → $3 per 1M - moonshotai/kimi-k2.5</description>
+  </item>
+  <item>
+    <title>Kimi K2.5 (Moonshot AI) - updated: New capability flags: videoIn</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:moonshotai/kimi-k2.5:2026-12-21T07:47:43.863Z</guid>
+    <pubDate>Mon, 21 Dec 2026 07:47:43 GMT</pubDate>
+    <description>New capability flags: videoIn - moonshotai/kimi-k2.5</description>
+  </item>
+  <item>
+    <title>Palmyra X5 (Writer) - updated: New capability flags: tools</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:writer/palmyra-x5:2026-12-21T07:47:43.863Z</guid>
+    <pubDate>Mon, 21 Dec 2026 07:47:43 GMT</pubDate>
+    <description>New capability flags: tools - writer/palmyra-x5</description>
+  </item>
+  <item>
+    <title>Qwen3 235B A22B Instruct 2507 (Alibaba · Qwen) - price: Input $0.09 → $0.14 · Output $0.55 → $0.80 per 1M</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">price:qwen/qwen3-235b-a22b-2507:2026-12-21T07:47:43.863Z</guid>
+    <pubDate>Mon, 21 Dec 2026 07:47:43 GMT</pubDate>
+    <description>Input $0.09 → $0.14 · Output $0.55 → $0.80 per 1M - qwen/qwen3-235b-a22b-2507</description>
+  </item>
+  <item>
+    <title>Qwen3 235B A22B Instruct 2507 (Alibaba · Qwen) - updated: Context 262144 → 262144 · Max output 16384 → 235929</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:qwen/qwen3-235b-a22b-2507:2026-12-21T07:47:43.863Z</guid>
+    <pubDate>Mon, 21 Dec 2026 07:47:43 GMT</pubDate>
+    <description>Context 262144 → 262144 · Max output 16384 → 235929 - qwen/qwen3-235b-a22b-2507</description>
+  </item>
+  <item>
+    <title>Qwen3 235B A22B Instruct 2507 (Alibaba · Qwen) - updated: New capability flags: caching</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:qwen/qwen3-235b-a22b-2507:2026-12-21T07:47:43.863Z</guid>
+    <pubDate>Mon, 21 Dec 2026 07:47:43 GMT</pubDate>
+    <description>New capability flags: caching - qwen/qwen3-235b-a22b-2507</description>
+  </item>
+  <item>
+    <title>Gemma 3 4B (Google) - price: Input $0.04 → $0.05 · Output $0.05 → $0.10 per 1M</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">price:google/gemma-3-4b-it:2026-12-21T07:47:43.863Z</guid>
+    <pubDate>Mon, 21 Dec 2026 07:47:43 GMT</pubDate>
+    <description>Input $0.04 → $0.05 · Output $0.05 → $0.10 per 1M - google/gemma-3-4b-it</description>
+  </item>
+  <item>
+    <title>Gemma 3 4B (Google) - updated: Context 131072 → 131072 · Max output 117964 → 16384</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:google/gemma-3-4b-it:2026-12-21T07:47:43.863Z</guid>
+    <pubDate>Mon, 21 Dec 2026 07:47:43 GMT</pubDate>
+    <description>Context 131072 → 131072 · Max output 117964 → 16384 - google/gemma-3-4b-it</description>
+  </item>
+  <item>
+    <title>Gemma 3 27B (Google) - price: Input $0.08 → $0.08 · Output $0.45 → $0.16 per 1M</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">price:google/gemma-3-27b-it:2026-12-21T07:47:43.863Z</guid>
+    <pubDate>Mon, 21 Dec 2026 07:47:43 GMT</pubDate>
+    <description>Input $0.08 → $0.08 · Output $0.45 → $0.16 per 1M - google/gemma-3-27b-it</description>
+  </item>
+  <item>
+    <title>Gemma 3 27B (Google) - updated: Context 131072 → 131072 · Max output 117964 → 16384</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:google/gemma-3-27b-it:2026-12-21T07:47:43.863Z</guid>
+    <pubDate>Mon, 21 Dec 2026 07:47:43 GMT</pubDate>
+    <description>Context 131072 → 131072 · Max output 117964 → 16384 - google/gemma-3-27b-it</description>
+  </item>
+  <item>
+    <title>Sonar (Perplexity) - updated: New capability flags: structured</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:perplexity/sonar:2026-12-21T07:47:43.863Z</guid>
+    <pubDate>Mon, 21 Dec 2026 07:47:43 GMT</pubDate>
+    <description>New capability flags: structured - perplexity/sonar</description>
+  </item>
+  <item>
+    <title>UnslopNemo 12B (TheDrummer) - updated: New capability flags: tools</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:thedrummer/unslopnemo-12b:2026-12-21T07:47:43.863Z</guid>
+    <pubDate>Mon, 21 Dec 2026 07:47:43 GMT</pubDate>
+    <description>New capability flags: tools - thedrummer/unslopnemo-12b</description>
+  </item>
+  <item>
+    <title>Nano Banana 3 (Google) - updated: New capability flags: audioIn</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:google/gemini-nano-banana-3:2026-12-20T17:55:53.110Z</guid>
+    <pubDate>Sun, 20 Dec 2026 17:55:53 GMT</pubDate>
+    <description>New capability flags: audioIn - google/gemini-nano-banana-3</description>
+  </item>
+  <item>
+    <title>Ling 3.2 Air (InclusionAI) - updated: New capability flags: structured</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:inclusionai/ling-3.2-air:2026-12-20T17:55:53.110Z</guid>
+    <pubDate>Sun, 20 Dec 2026 17:55:53 GMT</pubDate>
+    <description>New capability flags: structured - inclusionai/ling-3.2-air</description>
+  </item>
+  <item>
+    <title>Inkling (Thinking Machines) - updated: New capability flags: structured</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:thinkingmachines/inkling:2026-12-20T17:55:53.110Z</guid>
+    <pubDate>Sun, 20 Dec 2026 17:55:53 GMT</pubDate>
+    <description>New capability flags: structured - thinkingmachines/inkling</description>
+  </item>
+  <item>
+    <title>Kimi K2.7 Code (Moonshot AI) - updated: New capability flags: pdfIn</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:moonshotai/kimi-k2.7-code:2026-12-20T17:55:53.110Z</guid>
+    <pubDate>Sun, 20 Dec 2026 17:55:53 GMT</pubDate>
+    <description>New capability flags: pdfIn - moonshotai/kimi-k2.7-code</description>
+  </item>
+  <item>
+    <title>Kimi K2.6 (Moonshot AI) - updated: New capability flags: pdfIn</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:moonshotai/kimi-k2.6:2026-12-20T17:55:53.110Z</guid>
+    <pubDate>Sun, 20 Dec 2026 17:55:53 GMT</pubDate>
+    <description>New capability flags: pdfIn - moonshotai/kimi-k2.6</description>
+  </item>
+  <item>
+    <title>Hermes 4 405B (Nous Research) - updated: New capability flags: tools</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:nousresearch/hermes-4-405b:2026-12-20T17:55:53.110Z</guid>
+    <pubDate>Sun, 20 Dec 2026 17:55:53 GMT</pubDate>
+    <description>New capability flags: tools - nousresearch/hermes-4-405b</description>
+  </item>
+  <item>
+    <title>Gemma 3 4B (Google) - updated: New capability flags: pdfIn</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:google/gemma-3-4b-it:2026-12-20T17:55:53.110Z</guid>
+    <pubDate>Sun, 20 Dec 2026 17:55:53 GMT</pubDate>
+    <description>New capability flags: pdfIn - google/gemma-3-4b-it</description>
+  </item>
+  <item>
+    <title>Gemma 3 12B (Google) - updated: New capability flags: pdfIn</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:google/gemma-3-12b-it:2026-12-20T17:55:53.110Z</guid>
+    <pubDate>Sun, 20 Dec 2026 17:55:53 GMT</pubDate>
+    <description>New capability flags: pdfIn - google/gemma-3-12b-it</description>
+  </item>
+  <item>
+    <title>Gemma 3 27B (Google) - updated: New capability flags: reasoning</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:google/gemma-3-27b-it:2026-12-20T17:55:53.110Z</guid>
+    <pubDate>Sun, 20 Dec 2026 17:55:53 GMT</pubDate>
+    <description>New capability flags: reasoning - google/gemma-3-27b-it</description>
+  </item>
+  <item>
+    <title>Nova Lite 1.0 (Amazon) - updated: New capability flags: pdfIn, structured</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:amazon/nova-lite-v1:2026-12-20T17:55:53.110Z</guid>
+    <pubDate>Sun, 20 Dec 2026 17:55:53 GMT</pubDate>
+    <description>New capability flags: pdfIn, structured - amazon/nova-lite-v1</description>
+  </item>
+  <item>
+    <title>Nova Micro 1.0 (Amazon) - updated: New capability flags: imageIn, structured</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:amazon/nova-micro-v1:2026-12-20T17:55:53.110Z</guid>
+    <pubDate>Sun, 20 Dec 2026 17:55:53 GMT</pubDate>
+    <description>New capability flags: imageIn, structured - amazon/nova-micro-v1</description>
+  </item>
+  <item>
+    <title>Nova Pro 1.0 (Amazon) - updated: New capability flags: pdfIn, structured</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:amazon/nova-pro-v1:2026-12-20T17:55:53.110Z</guid>
+    <pubDate>Sun, 20 Dec 2026 17:55:53 GMT</pubDate>
+    <description>New capability flags: pdfIn, structured - amazon/nova-pro-v1</description>
+  </item>
+  <item>
+    <title>Muse Glimmer 1.5 (Meta) - updated: New capability flags: pdfIn</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:meta/muse-glimmer-1.5:2026-12-20T17:04:14.182Z</guid>
+    <pubDate>Sun, 20 Dec 2026 17:04:14 GMT</pubDate>
+    <description>New capability flags: pdfIn - meta/muse-glimmer-1.5</description>
+  </item>
+  <item>
+    <title>Nano Banana 3 (Google) - updated: New capability flags: pdfIn</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:google/gemini-nano-banana-3:2026-12-20T17:04:14.182Z</guid>
+    <pubDate>Sun, 20 Dec 2026 17:04:14 GMT</pubDate>
+    <description>New capability flags: pdfIn - google/gemini-nano-banana-3</description>
+  </item>
+  <item>
+    <title>Muse Glimmer 30B (Meta) - updated: New capability flags: pdfIn</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:meta/muse-glimmer-30b:2026-12-20T17:04:14.182Z</guid>
+    <pubDate>Sun, 20 Dec 2026 17:04:14 GMT</pubDate>
+    <description>New capability flags: pdfIn - meta/muse-glimmer-30b</description>
+  </item>
+  <item>
+    <title>Muse Spark 1.2 (Meta) - updated: New capability flags: audioIn</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:meta/muse-spark-1.2:2026-12-20T17:04:14.182Z</guid>
+    <pubDate>Sun, 20 Dec 2026 17:04:14 GMT</pubDate>
+    <description>New capability flags: audioIn - meta/muse-spark-1.2</description>
+  </item>
+  <item>
+    <title>Muse Spark 1.1 (Meta) - updated: New capability flags: audioIn</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:meta/muse-spark-1.1:2026-12-20T17:04:14.182Z</guid>
+    <pubDate>Sun, 20 Dec 2026 17:04:14 GMT</pubDate>
+    <description>New capability flags: audioIn - meta/muse-spark-1.1</description>
+  </item>
+  <item>
+    <title>Nano Banana Pro (Gemini 3 Pro Image) (Google) - updated: New capability flags: pdfIn</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:google/gemini-3-pro-image:2026-12-20T17:04:14.182Z</guid>
+    <pubDate>Sun, 20 Dec 2026 17:04:14 GMT</pubDate>
+    <description>New capability flags: pdfIn - google/gemini-3-pro-image</description>
+  </item>
+  <item>
+    <title>Qwen3.6 35B A3B (Alibaba · Qwen) - price: Input $0.12 → $0.12 · Output $0.90 → $0.88 per 1M</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">price:qwen/qwen3.6-35b-a3b:2026-12-20T17:04:14.182Z</guid>
+    <pubDate>Sun, 20 Dec 2026 17:04:14 GMT</pubDate>
+    <description>Input $0.12 → $0.12 · Output $0.90 → $0.88 per 1M - qwen/qwen3.6-35b-a3b</description>
+  </item>
+  <item>
+    <title>Qwen3.5-9B (Alibaba · Qwen) - price: Input $0.071 → $0.085 · Output $0.11 → $0.13 per 1M</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">price:qwen/qwen3.5-9b:2026-12-20T17:04:14.182Z</guid>
+    <pubDate>Sun, 20 Dec 2026 17:04:14 GMT</pubDate>
+    <description>Input $0.071 → $0.085 · Output $0.11 → $0.13 per 1M - qwen/qwen3.5-9b</description>
+  </item>
+  <item>
+    <title>GPT Audio (OpenAI) - updated: New capability flags: pdfIn</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:openai/gpt-audio:2026-12-20T17:04:14.182Z</guid>
+    <pubDate>Sun, 20 Dec 2026 17:04:14 GMT</pubDate>
+    <description>New capability flags: pdfIn - openai/gpt-audio</description>
+  </item>
+  <item>
+    <title>GPT Audio Mini (OpenAI) - updated: New capability flags: pdfIn</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:openai/gpt-audio-mini:2026-12-20T17:04:14.182Z</guid>
+    <pubDate>Sun, 20 Dec 2026 17:04:14 GMT</pubDate>
+    <description>New capability flags: pdfIn - openai/gpt-audio-mini</description>
+  </item>
+  <item>
+    <title>Nano Banana Pro (Gemini 3 Pro Image Preview) (Google) - updated: New capability flags: pdfIn</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:google/gemini-3-pro-image-preview:2026-12-20T17:04:14.182Z</guid>
+    <pubDate>Sun, 20 Dec 2026 17:04:14 GMT</pubDate>
+    <description>New capability flags: pdfIn - google/gemini-3-pro-image-preview</description>
+  </item>
+  <item>
+    <title>GPT-5.1-Codex (OpenAI) - updated: New capability flags: pdfIn</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:openai/gpt-5.1-codex:2026-12-20T17:04:14.182Z</guid>
+    <pubDate>Sun, 20 Dec 2026 17:04:14 GMT</pubDate>
+    <description>New capability flags: pdfIn - openai/gpt-5.1-codex</description>
+  </item>
+  <item>
+    <title>GPT-5.1-Codex-Mini (OpenAI) - updated: New capability flags: pdfIn</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:openai/gpt-5.1-codex-mini:2026-12-20T17:04:14.182Z</guid>
+    <pubDate>Sun, 20 Dec 2026 17:04:14 GMT</pubDate>
+    <description>New capability flags: pdfIn - openai/gpt-5.1-codex-mini</description>
+  </item>
+  <item>
+    <title>Nano Banana (Gemini 2.5 Flash Image) (Google) - updated: New capability flags: pdfIn</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">updated:google/gemini-2.5-flash-image:2026-12-20T17:04:14.182Z</guid>
+    <pubDate>Sun, 20 Dec 2026 17:04:14 GMT</pubDate>
+    <description>New capability flags: pdfIn - google/gemini-2.5-flash-image</description>
+  </item>
+  <item>
+    <title>INTELLECT-4 (Prime Intellect) - new: Listed · $0.10 in / $0.40 out per 1M</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">new:prime-intellect/intellect-4:2026-12-19T02:07:52.000Z</guid>
+    <pubDate>Sat, 19 Dec 2026 02:07:52 GMT</pubDate>
+    <description>Listed · $0.10 in / $0.40 out per 1M - prime-intellect/intellect-4</description>
+  </item>
+  <item>
+    <title>Muse Glimmer 1.5 (Meta) - new: Listed · $0.30 in / $1.20 out per 1M</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">new:meta/muse-glimmer-1.5:2026-12-18T21:52:37.000Z</guid>
+    <pubDate>Fri, 18 Dec 2026 21:52:37 GMT</pubDate>
+    <description>Listed · $0.30 in / $1.20 out per 1M - meta/muse-glimmer-1.5</description>
+  </item>
+  <item>
+    <title>Gemini Helium (Google) - new: Listed · $1.50 in / $7.50 out per 1M</title>
+    <link>https://radar.revai.dev/#models</link>
+    <guid isPermaLink="false">new:google/gemini-helium:2026-12-18T16:45:38.000Z</guid>
+    <pubDate>Fri, 18 Dec 2026 16:45:38 GMT</pubDate>
+    <description>Listed · $1.50 in / $7.50 out per 1M - google/gemini-helium</description>
+  </item>
+</channel>
+</rss>
